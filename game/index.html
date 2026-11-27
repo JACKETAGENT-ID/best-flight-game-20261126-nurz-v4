@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>MONSOON LIFELINE — Flood-Rescue Seaplane</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #0b1c26; height: 100%; overflow: hidden; }
+  #wrap { position: relative; width: 100vw; height: 100vh; }
+  canvas { display: block; width: 100vw; height: 100vh; image-rendering: auto; }
+  #err { position: absolute; left: 8px; top: 8px; color: #ffd27a; font: 12px monospace;
+        white-space: pre-wrap; z-index: 5; pointer-events: none; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="err"></div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
